@@ -1,0 +1,9 @@
+
+{
+  "name": "SweetDreams Baby Tracker",
+  "description": "A comprehensive and intuitive baby activity tracker designed for parents to log feeding, sleep, diaper changes, and solid food intake, featuring AI-powered insights for better child care.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
